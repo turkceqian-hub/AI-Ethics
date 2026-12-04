@@ -1,0 +1,13 @@
+{
+  "test_samples": 121,
+  "top1_accuracy": 0.6694,
+  "top3_accuracy": 0.9174,
+  "macro_precision": 0.7065,
+  "macro_recall": 0.6682,
+  "macro_f1": 0.6775,
+  "toxic_species_recall": {
+    "姑婆芋": 0.8125,
+    "咬人貓": 0.7333
+  },
+  "error_count": 40
+}

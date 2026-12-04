@@ -1,0 +1,28 @@
+# Environment & secrets
+.env
+*.env.local
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Raw & split datasets (large image folders; reproducible via scripts/01_download_inat.py)
+data/raw/
+data/split/
+data/health_raw/
+data/health_split/
+
+# Temporary archive downloads & loose root test photos
+*.zip
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/

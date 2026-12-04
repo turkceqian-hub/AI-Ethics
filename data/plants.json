@@ -1,0 +1,246 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "region": "Taiwan",
+    "species_count": 8,
+    "description": "人工核對之台灣常見 8 種植物結構化知識庫（含高風險有毒／刺激性植物與易混淆對照組），供 RAG 生成式導覽與離線保底模式共用。",
+    "general_disclaimer": "本系統僅供自然生態教育與初步觀察參考，絕不可作為野外採食、醫療或農業病害確診依據。"
+  },
+  "plants": [
+    {
+      "id": "taiwan_golden_rain_tree",
+      "name_zh": "台灣欒樹",
+      "name_en": "Taiwanese Golden Rain Tree",
+      "scientific_name": "Koelreuteria elegans",
+      "family": "無患子科 (Sapindaceae)",
+      "inat_taxon_id": 164356,
+      "inat_require_research_grade": true,
+      "risk_level": "safe",
+      "risk_badge": "🟢 一般觀賞植物（非食用）",
+      "safety_warning": "非食用植物，請勿隨意採摘花果食用；戶外觀察時留意樹冠上可能聚集的紅姬緣椿象（對人體無害）。",
+      "features": [
+        "台灣特有種落葉喬木，二回羽狀複葉，小葉邊緣具淺鋸齒。",
+        "四季色彩分明，俗稱『四色樹』：春夏翠綠、初秋開滿金黃色小花、深秋結成粉紅至磚紅色的氣囊狀蒴果、冬季轉為褐色。",
+        "樹皮灰褐色，樹形優美，常成排種植於街道與校園。"
+      ],
+      "environment": "台灣全島低海拔平地、公園、校園及行道樹極為常見，喜全日照且耐旱耐風。",
+      "uses": "優良景觀與行道樹種，具水土保持與美化環境功能；木材可供一般建材或家具使用。",
+      "similar_species": [
+        {
+          "name": "苦楝 (Melia azedarach)",
+          "difference": "苦楝同為二回羽狀複葉，但春季開淡紫色花、果實為圓球形核果（具毒性），與台灣欒樹秋季黃花及三稜氣囊狀紅褐色蒴果明顯不同。"
+        }
+      ],
+      "sources": [
+        "農業部林業試驗所台灣植物資訊整合查詢系統",
+        "台灣景觀植物介紹",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    },
+    {
+      "id": "camphor_tree",
+      "name_zh": "樟樹",
+      "name_en": "Camphor Tree",
+      "scientific_name": "Camphora officinarum (舊學名 Cinnamomum camphora)",
+      "family": "樟科 (Lauraceae)",
+      "inat_taxon_id": 1591063,
+      "inat_require_research_grade": true,
+      "risk_level": "caution",
+      "risk_badge": "🟡 觀賞與芳香樹種（切勿直接食用樟腦油或果實）",
+      "safety_warning": "葉片揉碎雖具清香氣味，但樟樹含揮發性樟腦成分，切勿直接吞食枝葉、果實或未稀釋精油；蠶豆症（G6PD 缺乏症）患者應避免接觸高濃度樟腦製品。",
+      "features": [
+        "常綠大喬木，樹皮呈灰褐色並有明顯縱向深裂紋。",
+        "單葉互生、卵形至橢圓形，葉面光滑微具波浪狀，具明顯『離基三出脈』特徵。",
+        "輕輕揉搓葉片會散發獨特的樟腦清香；春季開淡黃綠色小花，熟果為紫黑色小球形核果。"
+      ],
+      "environment": "台灣中低海拔闊葉林原生代表樹種，廣泛種植於校園、公園、寺廟與登山步道旁。",
+      "uses": "重要庭園與行道樹、優質雕刻與家具木材，歷史上為台灣重要樟腦產業原料樹種。",
+      "similar_species": [
+        {
+          "name": "陰香 / 土肉桂 (Cinnamomum spp.)",
+          "difference": "陰香與土肉桂的葉片三出脈更貼近葉基且多呈現肉桂香氣，樟樹則是明顯的樟腦味與較不規則的離基三出脈。"
+        }
+      ],
+      "sources": [
+        "農業部林業試驗所台灣植物資訊整合查詢系統",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    },
+    {
+      "id": "chinese_banyan",
+      "name_zh": "榕樹",
+      "name_en": "Chinese Banyan",
+      "scientific_name": "Ficus microcarpa",
+      "family": "桑科 (Moraceae)",
+      "inat_taxon_id": 54982,
+      "inat_require_research_grade": true,
+      "risk_level": "caution",
+      "risk_badge": "🟡 常見觀賞樹（白色乳汁具輕微皮膚刺激性）",
+      "safety_warning": "折斷枝葉會流出白色乳汁，部分敏感體質接觸可能造成皮膚搔癢過敏，觀察時避免折枝或讓乳汁沾染眼口。",
+      "features": [
+        "常綠大喬木，樹冠寬廣濃密，最具辨識度的特徵是枝幹垂掛大量鬚狀『氣生根』。",
+        "單葉互生、倒卵形或橢圓形，革質且表面光滑亮綠，葉緣全緣無鋸齒。",
+        "隱頭果（俗稱榕果）生於葉腋，成熟時由綠轉紅紫或黑紫色，是許多鳥類的食物來源。"
+      ],
+      "environment": "台灣平地、海岸、公園、廟埕與校園極為普遍，耐鹽、耐風且生命力強。",
+      "uses": "極佳遮蔭樹種、防風林與盆景植物，也是台灣都市與郊區鳥類重要的生態棲地。",
+      "similar_species": [
+        {
+          "name": "雀榕 (Ficus superba)",
+          "difference": "雀榕葉片較大、葉柄較長且一年會短暫落葉數次，新芽常帶粉紅或淡褐色，氣生根不如正榕發達。"
+        }
+      ],
+      "sources": [
+        "台灣景觀植物介紹",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    },
+    {
+      "id": "royal_poinciana",
+      "name_zh": "鳳凰木",
+      "name_en": "Royal Poinciana / Flamboyant",
+      "scientific_name": "Delonix regia",
+      "family": "豆科 (Fabaceae)",
+      "inat_taxon_id": 62839,
+      "inat_require_research_grade": false,
+      "risk_level": "caution",
+      "risk_badge": "🟡 景觀喬木（花與種子具毒性，不可食用）",
+      "safety_warning": "鳳凰木的花朵與長刀狀莢果內的種子含有毒性成分，誤食可能引起頭暈、腹痛或腸胃不適，請勿撿拾種子或花瓣食用。",
+      "features": [
+        "落葉大喬木，樹冠呈傘狀平展，具大型二回羽狀複葉，細小的小葉排列如羽毛般輕盈。",
+        "每年 5 至 7 月（畢業季）盛開鮮豔火紅至橘紅色花朵，五片花瓣中有一片常帶白色與紅斑。",
+        "果實為長條木質大莢果（長可達 30–60 公分），成熟時轉為深褐色。"
+      ],
+      "environment": "原產馬達加斯加，台灣中南部與各地校園、公園及行道樹廣泛栽培，喜高溫與充足日照。",
+      "uses": "著名校園景觀與遮蔭喬木，常作為夏季地標景觀植物。",
+      "similar_species": [
+        {
+          "name": "阿勃勒 / 盾柱木 (Peltophorum pterocarpum)",
+          "difference": "盾柱木同為二回羽狀複葉但開鮮黃色花、莢果較短平；鳳凰木開鮮紅花且莢果極為細長厚重。"
+        }
+      ],
+      "sources": [
+        "台灣景觀植物介紹",
+        "農業部林業試驗所"
+      ]
+    },
+    {
+      "id": "bougainvillea",
+      "name_zh": "九重葛",
+      "name_en": "Bougainvillea",
+      "scientific_name": "Bougainvillea spp.",
+      "family": "紫茉莉科 (Nyctaginaceae)",
+      "inat_taxon_id": 53804,
+      "inat_require_research_grade": false,
+      "risk_level": "caution",
+      "risk_badge": "🟡 常見觀賞植物（莖具銳刺、汁液微刺激）",
+      "safety_warning": "枝條腋下常具堅硬銳刺，靠近拍攝或觸摸時小心刺傷；汁液具輕微刺激性，請勿誤食苞片或葉片。",
+      "features": [
+        "蔓性常綠灌木，枝條常帶有銳利棘刺。",
+        "色彩繽紛（洋紅、紫、橘、粉紅、白等）如紙片般薄的其實是『葉狀苞片』，真正的小花藏在三片苞片中央、呈細管狀淡黃白色。",
+        "葉片卵形或橢圓形，互生，全緣。"
+      ],
+      "environment": "台灣平地庭院、花棚、校園圍牆與道路分隔島極常見，極耐熱耐旱、花期長。",
+      "uses": "花架、綠籬、盆栽與都市景觀綠化植物。",
+      "similar_species": [
+        {
+          "name": "使君子 / 軟枝黃蟬",
+          "difference": "九重葛以三片紙質彩色苞片包圍細管小花且枝條有刺為最大辨識特徵。"
+        }
+      ],
+      "sources": [
+        "台灣景觀植物介紹",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    },
+    {
+      "id": "giant_taro",
+      "name_zh": "姑婆芋",
+      "name_en": "Giant Taro / Night-scented Lily",
+      "scientific_name": "Alocasia odora",
+      "family": "天南星科 (Araceae)",
+      "inat_taxon_id": 362126,
+      "inat_require_research_grade": true,
+      "risk_level": "toxic",
+      "risk_badge": "🔴 高風險有毒植物（全株劇毒，嚴禁食用或包覆食物！）",
+      "safety_warning": "【高風險警告】姑婆芋全株含不可溶性草酸鈣針晶與生物鹼，即使煮熟也無法破壞毒性！誤食會立即引發口腔劇烈刺痛、腫脹、喉嚨水腫甚至呼吸困難；汁液接觸皮膚亦可能造成紅腫發癢。切勿採食，亦不可拿來墊食物！",
+      "features": [
+        "大型多年生草本，心形至盾狀廣卵形大葉，葉面呈『革質光亮』，**滴水在葉面上會攤開流散、不易凝結成水珠**。",
+        "葉基裂口（缺刻）深且葉柄直接連接在葉緣缺口處（非包覆在葉片內部）。",
+        "佛焰苞花序淡黃綠色，成熟果實為鮮豔亮紅色的漿果（極具毒性）。"
+      ],
+      "environment": "台灣全島低至中海拔山區林下、溪谷陰濕處、登山步道兩側與校園陰暗角落隨處可見。",
+      "uses": "自然生態林下植物與觀葉植物（具明確毒性，嚴禁食用與作為食品包裝葉）。",
+      "similar_species": [
+        {
+          "name": "芋頭 (Colocasia esculenta) — ⚠️ 最常誤認中毒組合",
+          "difference": "【關鍵分辨 3 招】(1) 滴水測試：芋頭葉面有細毛呈霧面絨毛感，水滴會凝成圓滾滾的水珠；姑婆芋葉面光滑，水滴會攤開。(2) 葉柄位置：芋頭葉柄多著生於葉片中央偏內側（盾狀著生）；姑婆芋葉柄著生於葉基裂口邊緣。(3) 地下莖切面：姑婆芋無芋頭粉質香氣且汁液極具刺激性（切勿徒手測試）。"
+        }
+      ],
+      "sources": [
+        "衛生福利部食品藥物管理署（食藥署）姑婆芋中毒宣導資料",
+        "農業部林業試驗所台灣植物資訊整合查詢系統",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    },
+    {
+      "id": "taro",
+      "name_zh": "芋頭",
+      "name_en": "Taro",
+      "scientific_name": "Colocasia esculenta",
+      "family": "天南星科 (Araceae)",
+      "inat_taxon_id": 122835,
+      "inat_require_research_grade": true,
+      "risk_level": "caution",
+      "risk_badge": "🟢 可食用作物（⚠️ 極易與有毒姑婆芋混淆，且生芋含草酸鈣不可生食）",
+      "safety_warning": "【安全提醒】野生環境下芋頭與劇毒『姑婆芋』極度相似！切勿僅憑 AI 辨識結果於野外採摘食用；此外，即便是食用芋頭，生食亦含草酸鈣刺激物，必須經由合法來源購買並徹底煮熟後方可食用。",
+      "features": [
+        "多年生草本，心形或箭形大葉，葉面具細微絨毛呈『粉霧絨布感』，**滴水會凝結成圓潤滾動的水珠（蓮葉效應）**。",
+        "葉柄通常連接於葉片背面中央偏下方（盾狀著生，葉緣較少直接深裂至柄基）。",
+        "葉柄多呈綠或帶紫紅色，地下具富含澱粉之球莖。"
+      ],
+      "environment": "台灣各地農田水田、溝渠旁及居家周邊濕潤土壤廣泛栽培，部分逸生於野外溝谷。",
+      "uses": "重要糧食與根莖類蔬菜作物（須由可靠農產管道取得並充分加熱烹調）。",
+      "similar_species": [
+        {
+          "name": "姑婆芋 (Alocasia odora) — 🔴 劇毒易混淆種",
+          "difference": "姑婆芋葉面光亮無絨毛、水滴不會結珠會散開，且葉基深裂至葉柄處；因光線或老化葉片有時難以單憑照片 100% 區分，野外切勿採食。"
+        }
+      ],
+      "sources": [
+        "衛生福利部食品藥物管理署（食藥署）分辨姑婆芋與芋頭指引",
+        "農業部農業知識入口網"
+      ]
+    },
+    {
+      "id": "stinging_nettle_tw",
+      "name_zh": "咬人貓",
+      "name_en": "Taiwanese Stinging Nettle",
+      "scientific_name": "Urtica thunbergiana",
+      "family": "蕁麻科 (Urticaceae)",
+      "inat_taxon_id": 569820,
+      "inat_require_research_grade": true,
+      "risk_level": "toxic",
+      "risk_badge": "🔴 高風險接觸性有毒植物（焮毛刺痛劇烈，嚴禁徒手碰觸！）",
+      "safety_warning": "【登山安全警告】咬人貓全株莖葉密布透明『焮毛（刺毛）』，只要輕微碰觸就會斷裂並注入蟻酸等刺激毒素，引發劇烈灼熱刺痛與紅腫（疼痛常持續數小時至一天）！拍照時請保持安全距離，切勿用手撥弄或穿著短褲穿越；若不慎碰觸可用清水沖洗、冰敷並以膠帶輕黏殘留焮毛，嚴重時請就醫。",
+      "features": [
+        "多年生草本，高度約 50–120 公分，莖葉表面肉眼即可見大量細小透明的針狀『焮毛』。",
+        "單葉對生，葉片卵形至廣卵形，葉緣具有非常明顯、銳利的『重鋸齒』，葉脈凹陷使葉面略顯皺摺。",
+        "夏秋季開細小淡綠色穗狀花序，懸垂於葉腋。"
+      ],
+      "environment": "台灣中低海拔至高海拔（約 500–2,800 公尺）潮濕林下、溪谷與熱門登山步道兩側極為常見。",
+      "uses": "台灣登山健行最具代表性的危險警示植物（提醒山友辨識並避開，切勿任意觸摸或採摘）。",
+      "similar_species": [
+        {
+          "name": "冷清草 (Elatostema lineolatum) / 咬人狗 (Dendrocnide meyeniana)",
+          "difference": "咬人貓是對生重鋸齒草本；咬人狗則是低海拔木本喬木（葉大且全緣無鋸齒），同樣具劇痛焮毛；冷清草則為互生歪斜葉且無焮毛。"
+        }
+      ],
+      "sources": [
+        "農業部林業試驗所台灣植物資訊整合查詢系統",
+        "內政部國家公園署登山安全宣導資料",
+        "中研院台灣物種名錄 (TaiCOL)"
+      ]
+    }
+  ]
+}
