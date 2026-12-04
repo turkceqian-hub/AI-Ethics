@@ -2,7 +2,7 @@
 
 軟體工程學系期末專案 — **100% 本地離線雙模型推論（零雲端上傳、登山無訊號可用）**。
 
-本系統結合 **PyTorch MobileNetV2 遷移學習**（物種分類＋葉片健康初檢雙模型）、**記憶體內自動剝除 EXIF / GPS 隱私保護**、**高風險有毒植物防誤判警示**，以及 **人工核對之台灣植物結構化知識庫**，已內附完整訓練模型權重（約 17.5 MB），在任何電腦下載後皆可直接啟動使用。
+本系統結合 **PyTorch 深度學習遷移學習**（v2 `EfficientNet-B0` 物種分類＋`MobileNetV2` 葉片健康初檢雙模型）、**記憶體內自動剝除 EXIF / GPS 隱私保護**、**高風險有毒植物防誤判警示**，以及 **人工核對之台灣植物結構化知識庫**，已內附完整訓練模型權重，在任何電腦下載後皆可直接啟動使用。
 
 ---
 
@@ -10,9 +10,16 @@
 1. **台灣常見 8 種植物（含高風險有毒／可食易混淆對照組）**
    - 台灣欒樹、樟樹、榕樹、鳳凰木、九重葛、**🔴 姑婆芋（劇毒）**、**芋頭（可食對照）**、**🔴 咬人貓（焮毛劇痛）**
 2. **純本地雙模型推論（無需 API Key、無網路也能跑）**
-   - `models/species_mobilenetv2.pth`：台灣 8 種植物分類模型（Top-1 `66.94%` / **Top-3 `91.74%`**，姑婆芋 Recall `81.25%` 且 **0 張誤判成芋頭**）
-   - `models/health_mobilenetv2.pth`：葉片健康初檢二分類模型（測試集準確率 **`98.44%`** / Macro F1 `98.23%`）
-3. **落實 AI 倫理與隱私保護**
+   - `models/species_efficientnet_b0_v2.pth`（15.6 MB）：v2 台灣 8 種植物分類模型（獨立測試集 243 張：**Top-1 `88.07%` / Top-3 `98.35%` / Macro F1 `88.02%`**，**咬人貓 Recall `100%`**、**姑婆芋 Recall `90.32%`**）
+   - `models/health_mobilenetv2.pth`（8.7 MB）：葉片健康初檢二分類模型（測試集準確率 **`98.44%`** / Macro F1 `98.23%`）
+3. **模型迭代優化對照（v1 → v2）**
+
+| 實驗版本 | 模型架構與資料規模 | Top-1 準確率 | Top-3 準確率 | Macro F1 | 姑婆芋 Recall | 咬人貓 Recall |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **v1（初版）** | MobileNetV2（100 張/類，測試 121 張） | 66.94% | 91.74% | 67.75% | 81.25% | 73.33% |
+| **v2（優化版）** | EfficientNet-B0（200 張/類＋兩階段微調＋TTA，測試 243 張） | **88.07%** (+21.1%) | **98.35%** (+6.6%) | **88.02%** (+20.3%) | **90.32%** | **100.00%** |
+
+4. **落實 AI 倫理與隱私保護**
    - **自動去 EXIF/GPS**：接收照片後於記憶體即時剝除 GPS 定位與裝置資訊，不寫入硬碟、不外傳。
    - **有毒植物升級警示**：Top-3 候選中只要出現姑婆芋或咬人貓（即使排第 2、3 名），強制跳出紅色警告與分辨口訣。
    - **低信心拒答機制**：最高信心低於門檻（預設 `60%`）時提醒重拍，不硬給單一答案。
@@ -59,12 +66,13 @@ taiwan-plant-ai/
 ├── setup_and_run_windows.bat     # Windows 跨電腦一鍵安裝與啟動腳本
 ├── setup_and_run_mac_linux.sh    # macOS / Linux 一鍵啟動腳本
 ├── models/
-│   ├── species_mobilenetv2.pth   # 已訓練之 8 種台灣植物分類模型 (8.8 MB)
-│   ├── species_classes.json      # 物種類別清單
-│   └── health_mobilenetv2.pth    # 已訓練之葉片健康初檢模型 (8.7 MB)
+│   ├── species_efficientnet_b0_v2.pth  # v2 主模型：8 種台灣植物 EfficientNet-B0 (15.6 MB)
+│   ├── species_mobilenetv2.pth         # v1 基準模型：MobileNetV2 (8.8 MB，供對照保留)
+│   ├── species_classes.json            # 物種類別清單
+│   └── health_mobilenetv2.pth          # 葉片健康初檢模型 (8.7 MB)
 ├── data/
-│   ├── plants.json               # 人工核對之台灣 8 種植物結構化知識庫
-│   └── dataset_licenses.csv      # 800 筆 iNaturalist 開放授權稽核清冊
+│   ├── plants.json                     # 人工核對之台灣 8 種植物結構化知識庫
+│   └── dataset_licenses.csv            # 1,600 筆 iNaturalist 開放授權稽核清冊
 ├── reports/                      # 混淆矩陣、訓練曲線、錯誤分析圖鑑與評估 JSON
 ├── src/                          # 核心模組 (privacy / predictor / safety / genai_guide)
 ├── scripts/                      # 資料下載、70/15/15 切分、本機訓練與評估腳本
