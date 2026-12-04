@@ -1,7 +1,7 @@
 @echo off
 chcp 65001 >nul
 echo ========================================================
-echo   AI Taiwan Plant Identifier - Windows Auto Setup & Run
+echo   AI Taiwan Plant Identifier - Windows Auto Setup and Run
 echo ========================================================
 
 cd /d "%~dp0"
@@ -24,5 +24,5 @@ echo [2/3] Checking and installing dependencies (CPU PyTorch + Streamlit)...
 .venv\Scripts\pip.exe install -q streamlit Pillow numpy pandas requests scikit-learn matplotlib
 
 echo [3/3] Starting web app at http://localhost:8501 ...
-.venv\Scripts\streamlit.exe run app.py
+.venv\Scripts\streamlit.exe run app.py --browser.gatherUsageStats false
 pause

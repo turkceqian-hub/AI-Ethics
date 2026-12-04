@@ -18,4 +18,4 @@ echo "[2/3] Installing dependencies..."
 .venv/bin/pip install -q -r requirements.txt
 
 echo "[3/3] Starting web app at http://localhost:8501 ..."
-.venv/bin/streamlit run app.py
+.venv/bin/streamlit run app.py --browser.gatherUsageStats false
